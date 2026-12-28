@@ -1,4 +1,5 @@
 # InsightIQ: Business Intelligence & Sales Analytics
+**Live app:** https://insightiq-palaksingh.streamlit.app/
 Week 1 of a data analytics internship, using the Olist Brazilian E-Commerce dataset.
 
 
