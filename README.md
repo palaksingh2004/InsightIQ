@@ -3,9 +3,6 @@
 
 Week 1 of a data analytics internship, using the Olist Brazilian E-Commerce dataset.
 
-
-![Dashboard](reports/dashboard.png)
-
 ## Features
 - Revenue, orders and customer KPIs
 - Monthly sales, top categories and region charts
