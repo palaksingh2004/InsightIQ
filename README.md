@@ -1,5 +1,5 @@
 # InsightIQ: Business Intelligence & Sales Analytics
-**Live app:** https://insightiq-palaksingh.streamlit.app/
+**Live App Link:** https://insightiq-palaksingh.streamlit.app/
 
 Week 1 of a data analytics internship, using the Olist Brazilian E-Commerce dataset.
 
@@ -30,3 +30,7 @@ Python, Pandas, Jupyter, SQLite, Matplotlib, Plotly, Streamlit, Power BI
 2. Put the five Olist CSV files in `data/`
 3. Open the notebook and choose Run All
 4. `streamlit run app.py`
+
+## CSV upload format
+The file needs these columns:
+`order_id, customer_unique_id, date, category, region, price`
